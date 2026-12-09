@@ -137,25 +137,24 @@ const defaultData: TPerformanceEvent = {
 
   // Фактическая дата спектакля
   // Формат: YYYY-MM-DDTHH:mm:ss+03:00
-  startDate: "2026-11-27T19:00:00+03:00",
+  startDate: "2027-01-07T19:00:00+03:00",
 
   // Подпись, которая будет отображаться на сайте.
-  dateLabel: "27 ноября, 19:00",
+  dateLabel: "07 января, 19:00",
 
   status: "scheduled",
 
-  ticketURL:
-    "https://duchg.ru/?p=66056",
+  ticketURL: "https://biletof.com/choose/?ra=21115&elem=0&var=2&frame=1",
 
   venue: {
-    name: "Дом учёных Научного центра РАН",
-    city: "Черноголовка",
-    streetAddress: "ул. Лесная, д. 11",
+    name: "ДК «Богородский»",
+    city: "Ногинск",
+    streetAddress: "ул. Текстилей, 31",
     country: "RU",
   },
   tickets: {
-    minPrice: 700,
-    maxPrice: 1100,
+    minPrice: 500,
+    maxPrice: 1300,
     currency: "RUB",
     availability: "InStock",
   },
